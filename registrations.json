@@ -1,0 +1,44 @@
+[
+    {
+        "name": null,
+        "email": "deepa2005@gmail.com",
+        "phone": "9150155169",
+        "courses": "AWS Solutions Architect Associate"
+    },
+    {
+        "name": "deepa M",
+        "email": "deepa2005@gmail.com",
+        "phone": "9150155169",
+        "courses": "AWS Cloud Practitioner"
+    },
+    {
+        "name": "kirthika D",
+        "email": "kirthikadurai0805@gmaill.com",
+        "phone": "8754536429",
+        "courses": "AWS Cloud Practitioner"
+    },
+    {
+        "name": "devi sri",
+        "email": "drdevisri05@gmail.com",
+        "phone": "8674443290",
+        "courses": "AWS Developer Associate"
+    },
+    {
+        "name": "devi sri",
+        "email": "drdevisri05@gmail.com",
+        "phone": "8674443290",
+        "courses": "AWS Cloud Practitioner"
+    },
+    {
+        "name": "devi sri",
+        "email": "drdevisri05@gmail.com",
+        "phone": "8674443290",
+        "courses": "AWS Cloud Practitioner"
+    },
+    {
+        "name": "deepa M",
+        "email": "kirthikadurai0805@gmaill.com",
+        "phone": "9150155169",
+        "courses": "AWS SysOps Administrator"
+    }
+]
